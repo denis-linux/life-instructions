@@ -7,3 +7,5 @@
 6. Сначала убирай необязательное, прежде чем добавлять новые элементы. [Источник](https://github.com/denis-linux/methodology/blob/main/cleanup-first-methodology.md).
 7. Задавай критерий достаточного результата и прекращай улучшение, когда дополнительная польза не оправдывает затрат. [Источник](https://github.com/denis-linux/methodology/blob/main/absolute-minimum-methodology.md).
 8. Сравни прогноз с результатом и обнови решение, а не подгоняй факты под ожидания. [Источник](https://github.com/denis-linux/methodology/blob/main/life-sandbox-methodology.md).
+
+9. Учись на последствиях: проверь наблюдаемый результат, правило и причинную связь, извлеки безопасную профилактическую инструкцию. Не считай неприятность доказательством собственной ошибки или внешнего указания; не повторяй вредное действие ради проверки. [Методология CDL-F](https://github.com/denis-linux/methodology/blob/main/consequence-driven-learning.md).
