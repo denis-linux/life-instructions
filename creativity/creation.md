@@ -9,3 +9,5 @@
 8. Не ограничивайся размышлениями: проведи небольшой безопасный эксперимент. [Источник](https://github.com/denis-linux/methodology/blob/main/action-first-research.md).
 9. Улучшай способ работы, а не только результат; сохраняй проверенные изменения. [Источник](https://github.com/denis-linux/methodology/blob/main/recursive-scientific-creator.md).
 10. Если готовое исследование остановилось из-за устранимого ограничения, проверь современные возможности его продолжения. [Источник](https://github.com/denis-linux/methodology/blob/main/research-continuation-constraint-removal.md).
+
+11. Улучшай не только техническую систему, но и способ её использования: сначала добейся необходимого результата, затем устрани дефекты и лишние действия пользователя, сохраняя безопасность и контроль. Проверь удобство отдельно от производительности. [Источник](https://github.com/denis-linux/methodology/blob/main/prototype-to-accessible-product.md).
