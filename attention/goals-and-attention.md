@@ -7,3 +7,5 @@
 6. Спроси, применима ли идея к текущей задаче: да — проверь, нет — пропусти, неизвестно — отложи. [Источник](https://github.com/denis-linux/methodology/blob/main/applied-synchronization-methodology.md).
 7. Отличай совпадения от причинности; оценивай источники независимо, не ищи персональных посланий. [Источник](https://github.com/denis-linux/methodology/blob/main/synchronization-methodology.md).
 8. Если новая идея полезна, но несрочна, запиши её и вернись к текущей задаче. [Источник](https://github.com/denis-linux/methodology/blob/main/goal-directed-attention.md).
+
+9. Сначала зафиксируй ядро идеи и желаемый итог, затем разворачивай детали. Сохрани исходную формулировку отдельно, чтобы не потерять намерение при пояснении. [ICF/1](https://github.com/denis-linux/methodology/blob/main/seed-driven-automation.md).
